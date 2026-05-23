@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "537083336625",
+    "project_id": "talentnest-36e1c",
+    "storage_bucket": "talentnest-36e1c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:537083336625:android:c7bdc38ddd7ada55d00f90",
+        "android_client_info": {
+          "package_name": "com.example.freelancing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOywvJ44FmOzw_ZyRahzdt5MHO3gpVMsQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
